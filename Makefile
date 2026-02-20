@@ -2,6 +2,8 @@
 PY = py
 
 .PHONY: preprocess train all clean
+setup:
+	pip install -r requirements.txt
 
 preprocess:
 	$(PY) src/preprocess.py
